@@ -19,5 +19,5 @@ EncPlex is written for the ARM based PJRC Teensy boards T-LC, T3.0 - T3.6 and T4
 - [[Periodic counting]]
 
 
-![Assembly 4067](img/assembly_4067.jpg)
+![Assembly 4067](img/assembly_encboard.jpg)
 
